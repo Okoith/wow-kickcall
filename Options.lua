@@ -89,13 +89,18 @@ local function buildOptions()
     type = "group",
     name = "KickCall",
     args = {
+      -- Addon-Version oben im Menü (ns.VERSION, zur Laufzeit aus der TOC gelesen)
+      version = {
+        type = "description", order = 0, width = "full",
+        name = function() return L["OPT_VERSION"]:format(ns.VERSION) .. "\n" end,
+      },
       -- SPEC 3.1: klar sagen, dass jeder gegnerische Zauber den Sound auslöst
       note = {
-        type = "description", order = 0, fontSize = "medium", width = "full",
+        type = "description", order = 1, fontSize = "medium", width = "full",
         name = L["OPT_NOTE"] .. "\n",
       },
       kick = {
-        type = "description", order = 1, width = "full",
+        type = "description", order = 2, width = "full",
         name = function()
           local names = ns.Kicks:Describe()
           if names then return L["OPT_KICK_FOUND"]:format(names) .. "\n" end

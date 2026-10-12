@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Compatible with patch 12.1.5 (Interface 120105)
+- The addon version is shown in the settings
+
 ## 1.0.0-beta.2
 
 - New option **Only when my interrupt is ready** under *Enemy starts casting* (off by default): the cast sound only plays while your interrupt is not on cooldown. The global cooldown alone does not count. If KickCall cannot tell, the sound plays.
