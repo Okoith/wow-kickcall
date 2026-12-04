@@ -1,6 +1,6 @@
 # KickCall – Spezifikation v1.0
 
-Stand: 30.09.2026 · WoW Retail 12.1.0 (Interface `120100`)
+Stand: 30.09.2026 · WoW Retail 12.1.7 (Interface `120107`)
 
 ## 1. Ziel
 
@@ -85,7 +85,7 @@ Wie VoidAlert: Ringpuffer in `KickCallDebugLog`, max. 5000 Einträge, Secret Val
 
 - Kein Frame auf dem Bildschirm
 - Bibliotheken per `.pkgmeta`: LibStub, CallbackHandler-1.0, AceDB-3.0, AceGUI-3.0, AceConfig-3.0, LibSharedMedia-3.0 (kein AceDBOptions)
-- TOC: `## Interface: 120100`, `## Version: @project-version@`, `## SavedVariables: KickCallDB, KickCallDebugLog`, `## IconTexture: Interface\AddOns\KickCall\media\icon.png`
+- TOC: `## Interface: 120107`, `## Version: @project-version@`, `## SavedVariables: KickCallDB, KickCallDebugLog`, `## IconTexture: Interface\AddOns\KickCall\media\icon.png`
 - `media/icon.png`: aus `docs/kickcall_logo.png` erzeugen (transparente Ränder abschneiden, quadratisch, 64 × 64 px, PNG mit Alpha)
 - `sounds/` und `media/` ins Paket, `docs/` nicht
 - Leistung: Namensplaketten erzeugen in großen Packs viele Ereignisse. Früh abbrechen (Unit-Filter vor allen anderen Aufrufen), keine Tabellen pro Ereignis anlegen, wenn Debug aus ist.
