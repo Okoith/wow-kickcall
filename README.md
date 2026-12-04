@@ -2,7 +2,7 @@
 
 <p align="center"><img src="docs/kickcall_logo.png" alt="KickCall logo" width="256"></p>
 
-World of Warcraft addon (Retail 12.1 and 12.1.5, Midnight) for **all classes**. It plays a sound as soon as an enemy starts casting a spell, so you can interrupt in time. Optionally a second sound follows when your interrupt was successful.
+World of Warcraft addon (Retail 12.1.7, Midnight) for **all classes**. It plays a sound as soon as an enemy starts casting a spell, so you can interrupt in time. Optionally a second sound follows when your interrupt was successful.
 
 Sound only, nothing is shown on the screen.
 
